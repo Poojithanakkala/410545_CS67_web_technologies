@@ -1,4 +1,4 @@
-# 410545_CS67_web_technologies\
+# 410545_CS67_web_technologies
 Project Overview
 
 This project is a front-end creative portfolio developed as part of the CS67 Web Technologies coursework. The website demonstrates applied knowledge of HTML, CSS, and JavaScript, combining technical correctness with an experience-oriented user interface suitable for academic assessment.
