@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS67 Portfolio | Poojitha NAKKALA</title>
+  <meta name="description" content="CS67 Web Technologies coursework portfolio for Poojitha NAKKALA." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="theme-pastel">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">PN</div>
+        <div class="brand-text">
+          <strong>Poojitha NAKKALA</strong>
+          <span>CS67 Web Technologies — Creative Portfolio Submission</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="toggleTheme" type="button" aria-pressed="false" title="Toggle theme">
+          Theme
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-controls="nav" aria-expanded="false">
+          Menu
+        </button>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#coursework">Coursework</a>
+        <a href="#testing">Testing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="about">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Creative portfolio built as CS67 coursework evidence</h1>
+          <p>
+            This website is a CS67 Web Technologies coursework submission created to demonstrate core front-end skills using
+            HTML, CSS, and JavaScript. The presentation style is intentionally “creative profile” to show design ability,
+            but every interactive feature is implemented to provide assessable evidence of DOM manipulation and user feedback.
+          </p>
+          <p>
+            The interface includes a theme switch, a project-detail modal, and a UI preview toggle to demonstrate interaction patterns
+            commonly used in modern web interfaces.
+          </p>
+
+          <div class="pills" aria-label="Core evidence tags">
+            <span class="pill">Semantic HTML</span>
+            <span class="pill">Responsive CSS</span>
+            <span class="pill">Modal UI</span>
+            <span class="pill">Theme Toggle</span>
+            <span class="pill">Validation</span>
+          </div>
+
+          <div class="actions">
+            <a class="btn" href="#showcase">View Showcase</a>
+            <a class="btn ghost" href="#contact">Open Contact</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile overview">
+          <h2>Profile Summary</h2>
+          <p>
+            I am Poojitha NAKKALA. This portfolio is structured to be visually clear for assessors and easy to justify in viva.
+            It avoids frameworks so the code clearly reflects individual understanding of core web technologies.
+          </p>
+          <div class="mini-grid">
+            <div class="mini-item">
+              <strong>Design goal</strong>
+              <span>Readable, calm, coursework-focused</span>
+            </div>
+            <div class="mini-item">
+              <strong>Interaction goal</strong>
+              <span>Modal + toggles for evidence</span>
+            </div>
+            <div class="mini-item">
+              <strong>Assessment goal</strong>
+              <span>Clear mapping to CS67 outcomes</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section class="section" id="showcase">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Showcase (Modal Demonstration)</h2>
+            <p class="lead">
+              This section demonstrates a common interaction pattern: clicking a card opens a modal with detailed content.
+              The modal is implemented in plain JavaScript and is designed to be easy to explain during assessment and viva.
+            </p>
+          </div>
+
+          <div class="toggle-box" aria-label="UI preview toggle">
+            <span class="toggle-label">UI Preview</span>
+            <button class="toggle-btn" id="togglePreview" type="button" aria-pressed="false">
+              Switch view
+            </button>
+          </div>
+        </div>
+
+        <!-- “Before/After” preview cards (no external images needed) -->
+        <div class="preview" id="preview">
+          <div class="preview-card before" id="beforeView" aria-label="Before view">
+            <h3>Before (basic layout)</h3>
+            <p>
+              A basic layout is readable but may not guide the user effectively. It can also lack interactive cues and
+              structured evidence presentation for coursework marking.
+            </p>
+          </div>
+          <div class="preview-card after" id="afterView" aria-label="After view" hidden>
+            <h3>After (improved layout)</h3>
+            <p>
+              This final version uses structured sections, consistent components, and interactive patterns (modal + toggles)
+              to improve clarity. It supports both usability and academic evaluation.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards" aria-label="Project cards">
+          <article class="card">
+            <h3>Modal Feature: Project Detail View</h3>
+            <p>
+              Clicking this card opens a modal window that explains the feature in a structured way. This demonstrates DOM manipulation,
+              event handling, and accessible UI behaviour.
+            </p>
+            <button class="btn small" type="button"
+                    data-modal-title="Project Detail Modal (JavaScript Feature)"
+                    data-modal-body="This modal is opened using JavaScript event listeners. It demonstrates a modern UI pattern where content is displayed without changing pages. The feature supports coursework assessment by showing DOM manipulation, UI state control, and user feedback. The close button and background click are handled to ensure the modal can be dismissed easily."
+            >
+              Open Details
+            </button>
+          </article>
+
+          <article class="card">
+            <h3>Theme Toggle: Pastel ↔ Deep Mode</h3>
+            <p>
+              The theme toggle changes the site’s appearance without reloading the page. It demonstrates class-based styling and JavaScript-driven
+              state changes. This also supports accessibility through contrast adjustments.
+            </p>
+            <button class="btn small" type="button"
+                    data-modal-title="Theme Toggle (Design + JavaScript Evidence)"
+                    data-modal-body="The theme toggle updates the body class to switch between pastel and deep modes. This is implemented to demonstrate dynamic UI changes and maintainability, where CSS variables control the visual identity. It is also a practical feature for user comfort and readability."
+            >
+              Open Details
+            </button>
+          </article>
+
+          <article class="card">
+            <h3>Validation: Clear Input Checking</h3>
+            <p>
+              The contact form uses validation rules and error feedback. The goal is not to submit data, but to demonstrate reliable client-side
+              checking and user guidance — a required front-end skill.
+            </p>
+            <button class="btn small" type="button"
+                    data-modal-title="Form Validation (User Feedback Evidence)"
+                    data-modal-body="The contact form validates name, email, and message length. Errors are shown directly beneath each field, and a success message is displayed for valid input. This demonstrates conditional logic, DOM updates, and UX-focused feedback."
+            >
+              Open Details
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSEWORK -->
+    <section class="section soft" id="coursework">
+      <div class="wrap">
+        <h2>Coursework Evidence (CS67 Mapping)</h2>
+        <p class="lead">
+          This section explains how the portfolio meets CS67 coursework requirements. The focus is on presenting evidence in an academic style:
+          what was implemented, why it matters, and how it supports marking and viva justification.
+        </p>
+
+        <div class="grid2">
+          <div class="panel">
+            <h3>Semantic HTML & structured content</h3>
+            <p>
+              The website uses semantic sections, meaningful headings, and labelled inputs. This supports accessibility and improves code clarity.
+              The navigation is organised to allow assessors to jump to key evidence areas quickly.
+            </p>
+            <p>
+              The structure is intentionally clean so that an examiner can evaluate the website without confusion.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Responsive CSS & consistent components</h3>
+            <p>
+              The design uses a consistent component system: cards, panels, buttons, and spacing rules. Media queries ensure that the layout
+              adapts to mobile devices with no overlap or broken structure. The pastel/deep theme demonstrates maintainable styling through
+              variables and class changes.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>JavaScript interaction as assessment evidence</h3>
+            <p>
+              JavaScript is used for meaningful interaction: modal open/close behaviour, preview toggle for UI states, theme switching, and
+              validation logic. These features demonstrate DOM selection, events, conditional rendering, and user feedback — all essential CS67 skills.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Why these features support viva</h3>
+            <p>
+              The modal and toggles provide clear points to explain technical decisions. During presentation, it is easy to demonstrate each feature
+              live and justify it using module concepts such as UI state, accessibility, and responsive design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTING -->
+    <section class="section" id="testing">
+      <div class="wrap">
+        <h2>Testing Summary</h2>
+        <p class="lead">
+          Testing is documented to demonstrate that the website is reliable and ready for academic submission. Testing focuses on responsiveness,
+          interaction behaviour, and form validation states. This documentation supports viva defence by showing structured development practice.
+        </p>
+
+        <div class="grid3">
+          <div class="panel">
+            <h3>Responsive checks</h3>
+            <p>
+              The layout was tested on desktop and mobile widths using browser developer tools. Cards and panels were verified to stack properly on
+              smaller screens, and text readability was checked to ensure there is no horizontal scrolling.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Interaction checks</h3>
+            <p>
+              The modal was tested for open/close behaviour using button click, close button click, and background click. The preview toggle was tested
+              repeatedly to confirm correct switching between views. Theme switching was tested to confirm consistent styling.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Validation checks</h3>
+            <p>
+              The form was tested with empty fields, invalid email formats, and short messages to confirm error feedback. Valid submissions were tested
+              to confirm a success message appears and the form resets for demonstration purposes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section soft" id="contact">
+      <div class="wrap">
+        <h2>Contact (Client-Side Validation)</h2>
+        <p class="lead">
+          This contact form is included for coursework demonstration only. It validates user inputs and provides clear feedback. It does not submit to a server.
+          The goal is to demonstrate front-end validation logic and user guidance using JavaScript.
+        </p>
+
+        <form class="form" id="form" novalidate>
+          <div class="row2">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" type="text" autocomplete="name" />
+              <small class="err" id="nameErr"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" type="email" autocomplete="email" />
+              <small class="err" id="emailErr"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="msg">Message</label>
+            <textarea id="msg" rows="5"></textarea>
+            <small class="err" id="msgErr"></small>
+          </div>
+
+          <button class="btn" type="submit">Validate</button>
+          <p class="status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <span>© Poojitha NAKKALA | CS67 Web Technologies</span>
+      <a href="#about">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden></div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-inner">
+      <div class="modal-head">
+        <h3 id="modalTitle">Modal title</h3>
+        <button class="icon-btn" id="closeModal" type="button" aria-label="Close modal">Close</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
